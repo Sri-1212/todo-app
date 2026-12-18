@@ -30,7 +30,7 @@ LIVE DEMO :  todo-app-three-theta-89.vercel.app
 ### Frontend
 - HTML5
   react
-- Vanilla CSS3 (Custom Properties & Glassmorphism UI)
+- Vanilla  (Custom Properties & Glassmorphism UI)
 
 
 ---
