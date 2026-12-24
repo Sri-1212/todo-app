@@ -168,4 +168,4 @@ Open your browser and navigate to `http://localhost:5500`.
 - Password reset functionality.
 - Dark / light theme toggle button.
 - Pagination for large task lists.
-- WebSocket or SSE integration for real-time multi-device synchronization.
+- WebSocket or SSE integration for real-time multi-device synchronization...
